@@ -1,5 +1,13 @@
 dist/
 models/**/*.pt
+/data/
+/.venv/
+/.venv-*/
+/.env
+/.env.*
+!/.env.example
+/web-assets/
+/engine/runs/
 __pycache__/
 *.pyc
 engine/build*/

@@ -35,10 +35,17 @@ author fields.
 4. **Git history.** A fresh history, all commits by the repository owner, with the e-mail address the
    owner chose for this repository. Third-party e-mail addresses appear only in the licence headers of
    a vendored library (`engine/third_party/nlohmann/json.hpp`).
+5. **Follow-up review.** An independent check found a local user-folder path in the upstream bridge
+   documentation. It was replaced with a neutral description, including in the unpublished git
+   history. The release's own `.gitignore` now excludes `data/`, local environments, `.env` files
+   (apart from an example), game assets and upstream run outputs. These rules prevent accidental
+   commits of generated host names, local paths and optional Telegram credentials; no such credentials
+   were found in the release. The upstream reference agent's weights are not part of the models archive.
 
 ## Result
 
-The final scan found no matches in any category, apart from false positives: the word "token" in the
-network descriptions, random byte sequences inside the float weights, the internal file names of the
-PyTorch archives, the operating system name "Windows", game item names that contain a searched word
-(e.g. "Swift Strike"), and the generic pattern descriptions in this file itself.
+After the follow-up fixes, the scans found no credential patterns, private network addresses or local
+user-folder paths in the published files or reachable git history. The author's chosen public
+identity and the upstream attribution remain. Model metadata checks found no private paths or
+credentials. This records the checks performed on this release; it is not a guarantee against every
+possible secret format. Future releases need their own scan, including any attached archives.

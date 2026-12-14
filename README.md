@@ -24,6 +24,10 @@ much stronger (about 93% in its own engine); [JOURNEY.md](JOURNEY.md) says what 
 The code comments often cite the project's internal notes (`PLAN.md`, `research/...`, `docs/...`). Those
 notes are not part of this release; the comments themselves say what was measured and decided.
 
+The supported entry point runs our final bot inside the simulator. The upstream live-game bridge in
+`engine/silverbot/bridge/` uses the upstream reference agent, not our final bot. That agent's weights
+are not included in this repository or in the models archive, and our bot does not need them.
+
 ## Getting started
 
 Requirements: Python 3.12+, a C++20 compiler (clang or GCC on Linux; clang-cl with Visual Studio Build
@@ -47,6 +51,9 @@ The networks: download `sts-bot-models-v1.zip` from the Release `models-v1` of t
 it at the repository's root (it creates `models/<name>/*.pt`), then run
 `python scripts/install_models.py`, which copies them where the scripts look for them (`data/`).
 How to play full games with the final bot is in [FINAL_BOT.md](FINAL_BOT.md#running-it).
+
+Local data, environments, credentials, game assets and upstream run outputs are excluded by
+`.gitignore`. Keep any such files out of the published repository and release archives.
 
 ## Data from human players
 
