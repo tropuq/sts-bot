@@ -1,0 +1,502 @@
+{
+ "b2p/b2p1.pt": {
+  "bytes": 1498417,
+  "meta_strings": {
+   ".point": "act3_campfire"
+  },
+  "params": 371716,
+  "sha256": "221e0d4d43e3a7aff87e669d084a0ef390dad9fd075513399d42cac86bbd7b9e"
+ },
+ "b2p/b2p2.pt": {
+  "bytes": 1498417,
+  "meta_strings": {
+   ".point": "act3_campfire"
+  },
+  "params": 371716,
+  "sha256": "58a6733402622a3f0155f921ff0f54bd97d179d9b4407de3651d76f07a10cc4b"
+ },
+ "b2p/b2p3.pt": {
+  "bytes": 1498417,
+  "meta_strings": {
+   ".point": "act3_campfire"
+  },
+  "params": 371716,
+  "sha256": "4bea498f9c1c312acb146a96e2bb212286ca04655a7f0f03239f3c31bbff85d9"
+ },
+ "b2p/b2p4.pt": {
+  "bytes": 1498417,
+  "meta_strings": {
+   ".point": "act3_campfire"
+  },
+  "params": 371716,
+  "sha256": "8e76b4311b062bd7f7f724c77efaf550f3a18cdd40bbc195a7675567d3ff1493"
+ },
+ "fo2a/fo2a.pt": {
+  "bytes": 1637481,
+  "meta_strings": {
+   ".cfg.enc": "boss"
+  },
+  "params": 405773,
+  "sha256": "deb75ecfc987272457d5fd77765df3f50939b95247be4c7c234fcee378aeb518"
+ },
+ "j1g/j1g.pt": {
+  "bytes": 1535839,
+  "meta_strings": {
+   ".encounters": "SHIELD_AND_SPEAR"
+  },
+  "params": 380844,
+  "sha256": "b0de2d15e92993eb708906300f646cd355535420ff012937873376c85e55a111"
+ },
+ "j4d/j4d.pt": {
+  "bytes": 1535775,
+  "meta_strings": {
+   ".encounters": ""
+  },
+  "params": 380844,
+  "sha256": "ba5aa61c5875ad1ce48ed8ed356740399b99fcbe62bb6a7eee8ca5668a468ba4"
+ },
+ "v1m1a/v1m1a1.pt": {
+  "bytes": 4804702,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c.arch": "v2",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k1i6",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k1i6",
+   ".kind": "v3",
+   ".pair_kinds": "twins",
+   ".path_pair_state": "arrival",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act1_any",
+   ".target": "heart"
+  },
+  "params": 1182884,
+  "sha256": "9a8fc48b2e89cedb27937ac3975985e348575c6f55289e47e09e82b72cf88d07"
+ },
+ "v1m1a/v1m1a2.pt": {
+  "bytes": 4804702,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c.arch": "v2",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k1i6",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k1i6",
+   ".kind": "v3",
+   ".pair_kinds": "twins",
+   ".path_pair_state": "arrival",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act1_any",
+   ".target": "heart"
+  },
+  "params": 1182884,
+  "sha256": "f61ad6c0beef7a186d13dc3e802aa59cf57c50f6c266b82d45a32da0134e85c1"
+ },
+ "v1m1a/v1m1a3.pt": {
+  "bytes": 4804702,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c.arch": "v2",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k1i6",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k1i6",
+   ".kind": "v3",
+   ".pair_kinds": "twins",
+   ".path_pair_state": "arrival",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act1_any",
+   ".target": "heart"
+  },
+  "params": 1182884,
+  "sha256": "21e5f656edfa7410a1e0f447046911414783421d02c0a29829588ebda0e7217e"
+ },
+ "v1m1a/v1m1a4.pt": {
+  "bytes": 4804702,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c.arch": "v2",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k1i6",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k1i6",
+   ".kind": "v3",
+   ".pair_kinds": "twins",
+   ".path_pair_state": "arrival",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act1_any",
+   ".target": "heart"
+  },
+  "params": 1182884,
+  "sha256": "e986511637801da943c435392245eb9176c17e4701239ac10a7437e61ba73165"
+ },
+ "v2nb/v2nb1.pt": {
+  "bytes": 6899519,
+  "meta_strings": {
+   ".k2.names[0]": "k2d0",
+   ".k2.paths": "none",
+   ".k2_inputs": "",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k2c2",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k2c2",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 1701638,
+  "sha256": "785aa91ca53a128e81f6f454a8b3b7ee5c6d980aa1ea57e8fcca0359ff1168d4"
+ },
+ "v2nb/v2nb2.pt": {
+  "bytes": 6899519,
+  "meta_strings": {
+   ".k2.names[0]": "k2d0",
+   ".k2.paths": "none",
+   ".k2_inputs": "",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k2c2",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k2c2",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 1701638,
+  "sha256": "f584c9bb66123ce59ec3f80a4a7dc2f87175c1662deb661cfd74febcf2aab749"
+ },
+ "v2nb/v2nb3.pt": {
+  "bytes": 6899519,
+  "meta_strings": {
+   ".k2.names[0]": "k2d0",
+   ".k2.paths": "none",
+   ".k2_inputs": "",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k2c2",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k2c2",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 1701638,
+  "sha256": "7ae81f69bd37d7cba13fc6a00a163b5c034efbd8d2c8c5fdee12b718594fb713"
+ },
+ "v2nb/v2nb4.pt": {
+  "bytes": 6899519,
+  "meta_strings": {
+   ".k2.names[0]": "k2d0",
+   ".k2.paths": "none",
+   ".k2_inputs": "",
+   ".k2c.mode": "sum",
+   ".k2c.name": "k2c2",
+   ".k2c_mode": "sum",
+   ".k2c_name": "k2c2",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 1701638,
+  "sha256": "6ae92a59a2e4fc989e6e137685df897d42a8aa7369aecd0b5fc5040fdf6c5041"
+ },
+ "v3mad/v3mad1.pt": {
+  "bytes": 2269250,
+  "meta_strings": {
+   ".cterm_relics[0]": "LIZARD_TAIL",
+   ".cterm_relics[1]": "OMAMORI",
+   ".cterm_relics[2]": "MAW_BANK",
+   ".cterm_relics[3]": "GIRYA",
+   ".cterm_relics[4]": "WING_BOOTS",
+   ".graft.made": "2026-12-10 03:13:46",
+   ".graft.relics[0]": "LIZARD_TAIL",
+   ".graft.relics[1]": "OMAMORI",
+   ".graft.relics[2]": "MAW_BANK",
+   ".graft.relics[3]": "GIRYA",
+   ".graft.relics[4]": "WING_BOOTS",
+   ".graft.term_from": "v3cn1",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".name": "v3mad1",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 559334,
+  "sha256": "1fa98e9e981a17270f991e6db521cff2fb2e208440786e31272a784e0d46bfd3"
+ },
+ "v3mad/v3mad2.pt": {
+  "bytes": 2269250,
+  "meta_strings": {
+   ".cterm_relics[0]": "LIZARD_TAIL",
+   ".cterm_relics[1]": "OMAMORI",
+   ".cterm_relics[2]": "MAW_BANK",
+   ".cterm_relics[3]": "GIRYA",
+   ".cterm_relics[4]": "WING_BOOTS",
+   ".graft.made": "2026-12-10 03:13:46",
+   ".graft.relics[0]": "LIZARD_TAIL",
+   ".graft.relics[1]": "OMAMORI",
+   ".graft.relics[2]": "MAW_BANK",
+   ".graft.relics[3]": "GIRYA",
+   ".graft.relics[4]": "WING_BOOTS",
+   ".graft.term_from": "v3cn2",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".name": "v3mad2",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 559334,
+  "sha256": "9ae30d76c4ffb29689014093d17f150f7fc5d88f4ea2cc64861d1db300ea1b04"
+ },
+ "v3mad/v3mad3.pt": {
+  "bytes": 2269250,
+  "meta_strings": {
+   ".cterm_relics[0]": "LIZARD_TAIL",
+   ".cterm_relics[1]": "OMAMORI",
+   ".cterm_relics[2]": "MAW_BANK",
+   ".cterm_relics[3]": "GIRYA",
+   ".cterm_relics[4]": "WING_BOOTS",
+   ".graft.made": "2026-12-10 03:13:47",
+   ".graft.relics[0]": "LIZARD_TAIL",
+   ".graft.relics[1]": "OMAMORI",
+   ".graft.relics[2]": "MAW_BANK",
+   ".graft.relics[3]": "GIRYA",
+   ".graft.relics[4]": "WING_BOOTS",
+   ".graft.term_from": "v3cn3",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".name": "v3mad3",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 559334,
+  "sha256": "a3e7ccea57810f460fe70e149044fcd853a9645649e49da5d3480b667fe6517e"
+ },
+ "v3mad/v3mad4.pt": {
+  "bytes": 2269250,
+  "meta_strings": {
+   ".cterm_relics[0]": "LIZARD_TAIL",
+   ".cterm_relics[1]": "OMAMORI",
+   ".cterm_relics[2]": "MAW_BANK",
+   ".cterm_relics[3]": "GIRYA",
+   ".cterm_relics[4]": "WING_BOOTS",
+   ".graft.made": "2026-12-10 03:13:47",
+   ".graft.relics[0]": "LIZARD_TAIL",
+   ".graft.relics[1]": "OMAMORI",
+   ".graft.relics[2]": "MAW_BANK",
+   ".graft.relics[3]": "GIRYA",
+   ".graft.relics[4]": "WING_BOOTS",
+   ".graft.term_from": "v3cn4",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".name": "v3mad4",
+   ".paths": "stats",
+   ".paths_mode": "stats",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 559334,
+  "sha256": "9763867e27121f17789ad893ebb7dde12cd98362bb4656cbea7b63574d45f39e"
+ },
+ "v4m1a/v4m1a1.pt": {
+  "bytes": 1524637,
+  "meta_strings": {
+   ".point": "all"
+  },
+  "params": 378244,
+  "sha256": "b975baee8203b81080d23009114f547f23956e693e208e4a842146a711a0e43f"
+ },
+ "v4m1a/v4m1a2.pt": {
+  "bytes": 1524637,
+  "meta_strings": {
+   ".point": "all"
+  },
+  "params": 378244,
+  "sha256": "a6cf28b78d2e37176c2a6cd97c8b49b7163407efae0af79bd39ab028df9bdb05"
+ },
+ "v4m1a/v4m1a3.pt": {
+  "bytes": 1524637,
+  "meta_strings": {
+   ".point": "all"
+  },
+  "params": 378244,
+  "sha256": "2c39f5663a4e48c1bb525e6f13e7add8c8bf1c19d19bd8cfc02dbc2adfcb5003"
+ },
+ "v4m1a/v4m1a4.pt": {
+  "bytes": 1524637,
+  "meta_strings": {
+   ".point": "all"
+  },
+  "params": 378244,
+  "sha256": "7adbc6670a4eb732cf2c7e4852078a69f57347cb1df72143abc3698609cc22b1"
+ },
+ "w2n/w2n1.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "07e5cea3ace5db1e6f4f23629569b3938db012d167a4a919ee94f5ae898bb9e9"
+ },
+ "w2n/w2n2.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "19814755581dde3d2a521b5cc04450b6d4b345a7806f4c31b1545f6c8d72b480"
+ },
+ "w2n/w2n3.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "622a5eb933a7864f4ce7d9d99031996d5abc0b2232d69691740df01867468727"
+ },
+ "w2n/w2n4.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act2_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "289e1d701fe39e1677474d66aab1a40d35c1b0ddfc3357b01751c58a796b4a68"
+ },
+ "w3n/w3n1.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "d468f74bce53be9fb5a2f9bcf8d766bb91e417a89087661363e1f4bdef619a37"
+ },
+ "w3n/w3n2.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "72d0a2a51fa0970cc2370c07009c8e6c4f4439362804cf6b8fb7a6273cf85ace"
+ },
+ "w3n/w3n3.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "24deb81b54084c2a922089164ff2252e39705f624f6c90353f508a687833f2ee"
+ },
+ "w3n/w3n4.pt": {
+  "bytes": 2255243,
+  "meta_strings": {
+   ".counter_relics": "",
+   ".feature_term": "",
+   ".k2_inputs": "",
+   ".k2c_mode": "sum",
+   ".k2c_name": "",
+   ".kind": "v3",
+   ".paths": "none",
+   ".paths_mode": "none",
+   ".point": "act3_any",
+   ".target": "heart"
+  },
+  "params": 556396,
+  "sha256": "c880197fa30f3c73115540af8ff4bb4d27d9510db339a1683f4fa2db03bdb6e1"
+ }
+}
