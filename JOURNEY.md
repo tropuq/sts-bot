@@ -222,7 +222,7 @@ simple greedy rule.
 - The act 4 value network reached about 91% explained variance on held-out act 4 states. Single
   networks started to memorise after a few hundred steps, so every value network became an **ensemble
   of four**.
-- Then act 3 (V_3, and B_3 for the last campfire), then act 2 (V_2, B_2, W_3). On a fixed benchmark of
+- Then act 3 (V_3, and B_3 for the last campfire; later V_3 took that choice over too), then act 2 (V_2, B_2, W_3). On a fixed benchmark of
   400 full games, Hearts rose from **68** (old bot) to **152**. Steps on the way: new act 3–4 values
   +6.0 ± 2.0 pp; the first V_2 *hurt* (−5.8 ± 2.5 pp) because it had seen only starts taken from human runs, and
   adding our own starts fixed it; `tm` in every hallway fight of acts 2–3: +4.2 ± 1.9 pp.
