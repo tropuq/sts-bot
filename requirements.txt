@@ -1,0 +1,16 @@
+# Build tools for the C++ engine (pip versions, so no system install is needed besides a C++ compiler).
+cmake>=3.29
+ninja
+pybind11>=2.13
+
+# The bot and its networks.
+numpy
+torch>=2.4
+
+# Game records (stsbot.recorder, scripts/dump77.py).
+pyarrow>=18
+duckdb>=1.1
+
+# The vendored reference agent in engine/silverbot.
+tqdm
+pandas
