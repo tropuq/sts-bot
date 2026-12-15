@@ -1,8 +1,11 @@
-# A fair Slay the Spire bot: Ironclad A20, killing the Heart
+# sts-bot
 
-This repository shares a research project: a bot for **Slay the Spire 1** that plays full **Ironclad,
-Ascension 20** runs and tries to kill the Corrupt Heart, **without cheating**. It never reads the game's
-random number generator or the draw order; every simulated future gets fresh random seeds.
+**A bot for Slay the Spire 1 that plays full Ironclad runs on Ascension 20 and kills the Heart in 43% of
+them** (53% with a slower decision-time search). Fights are played by Monte Carlo tree search; every
+other decision (map, cards, shop, events, campfires) by value networks learned backwards from the Heart.
+
+Like any fair bot, it only uses what a player sees: it never reads the game's random number generator
+or the draw order, and every simulated future gets fresh random seeds.
 
 The final bot kills the Heart in **43.4%** of 4000 full A20 runs from Neow (95% interval 41.8–44.9%),
 and in **53%** of 300 runs when a slow decision-time search is added. For comparison, Daniel Ziegler's
