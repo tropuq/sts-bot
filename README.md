@@ -58,6 +58,24 @@ How to play full games with the final bot is in [FINAL_BOT.md](FINAL_BOT.md#runn
 Local data, environments, credentials, game assets and upstream run outputs are excluded by
 `.gitignore`. Keep any such files out of the published repository and release archives.
 
+## Hardware used
+
+Everything ran on ordinary consumer hardware plus some rented cloud machines, over about eight weeks
+(October to December 2026).
+
+- **GPU for training the networks:** one AMD Radeon RX 9070 XT (16 GB), with PyTorch on ROCm. Almost
+  all networks were trained on it. A laptop-class NVIDIA GeForce GTX 1660 Ti (6 GB) ran some smaller
+  jobs.
+- **CPU for playing games** (training data, twins, paired gates, evaluations): this is where almost all
+  the compute went, because every fight is a 10 000-simulation search.
+  - Home machines: one desktop and three laptops with about 50 CPU threads together (AMD Ryzen 5 7500F,
+    Intel Core i7-11850H, i7-9750H, i5-1135G7).
+  - Rented cloud VMs (Google Cloud, AWS, Azure) for parts of the project, the largest with 56 threads.
+  - At the peak, about 120–150 CPU threads played games at the same time; for long stretches only
+    the home machines did.
+- **Time per game:** about 2–3 minutes of one CPU thread for a full game with the final bot, about an
+  hour with the decision-time search.
+
 ## Data from human players
 
 Some training games of the strategic networks started from deck states taken from human runs: a large
