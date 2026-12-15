@@ -1,7 +1,7 @@
 """Learning from the end, act 1: whole games from act 1 for V_1 (and B_1), and act 2's starts of our own games (the
 user's decisions of 2026-12-04 16:17: until Tuesday only games from act 1's start, replays of later acts where the
 networks misjudge new decks, and learning; 16:33: starts from the middle of act 1, twins and option sets, as act 2 had
-them; PLAN.md 2.2, act 1; handoffs/2026-11-09-1530-az-strategia.md, "Plan do wtorku 2026-12-08").
+them; PLAN.md 2.2, act 1).
 
 Starts (--start):
 - neow: a new A20 Ironclad game from its seed (--seeds lo-hi), from Neow on: act 1's start is always the same deck, so
