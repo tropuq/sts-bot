@@ -49,3 +49,37 @@ user-folder paths in the published files or reachable git history. The author's 
 identity and the upstream attribution remain. Model metadata checks found no private paths or
 credentials. This records the checks performed on this release; it is not a guarantee against every
 possible secret format. Future releases need their own scan, including any attached archives.
+
+## Independent review (2026-12-15)
+
+A second check, done from scratch without relying on the sections above. Scope: every blob reachable
+from `main` (all 8 commits), the files at `main`, commit messages and author/committer fields, the
+remote's branches and tags, the GitHub repository description and topics, and the Release `models-v1`
+(its description and the archive `sts-bot-models-v1.zip`, downloaded from GitHub).
+
+- **Secrets.** Patterns for private keys, GitHub, Telegram, OpenAI/Anthropic, Google and AWS tokens,
+  Azure connection strings, UUIDs (subscription or tenant ids), `password`/`token`/`secret`
+  assignments, plus a Shannon-entropy scan of long tokens. The project's real credential values
+  available on the build machine were also searched for literally. No matches; the Telegram helper
+  reads its token from the environment or from an ignored local file.
+- **Private data.** No work e-mail address, logins, home or user-folder paths, IP addresses (no IPv4
+  address at all appears in the history), host names of the project's machines, cloud project or
+  subscription ids, billing amounts, or internal account and session labels. The author's chosen
+  public name and e-mail appear only in `LICENSE` and the commit fields, as intended.
+- **Other players.** No run files, no player names or account ids, no hard-coded decks of specific
+  people; only the general statement that some training games started from states of human runs.
+- **Game assets.** No images, sounds or other binary files in the history; the only game text is item
+  names and short engine prompts, as in the public upstream.
+- **GitHub.** The remote has only `main` and the tag `models-v1`; its first push was this history, with
+  no force-push, so no earlier commits are reachable there.
+- **Models archive.** The downloaded archive is byte-identical to the local build (SHA-256
+  `d43184299461aaccf0d44e6ef5cefe6473eb81d37dee40f83ec4dc7e279bd3c1`). Every `.pt` was opened as a zip
+  and its pickle disassembled: only layer names, training settings, relic names, checkpoint names and
+  two save timestamps; no paths, host names or user names. A byte scan of all files found no printable
+  private strings.
+
+One fix was made: a code comment in `scripts/act1_play.py` cited an internal working-notes file whose
+name carried a session label; the reference was removed. It held no secret, so the history was not
+rewritten.
+
+**Verdict:** clean. Nothing private was found in the repository, its history or the release archive.
